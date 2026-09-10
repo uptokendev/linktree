@@ -36,7 +36,7 @@ const links: LinkItem[] = [
   },
   {
     label: "Discord",
-    href: "https://discord.gg/aXTkn3Asu",
+    href: "https://discord.gg/SuS9E8nQYV",
     eyebrow: "Squad comms",
     description: "Coordinate with squads, follow launches, and get community support.",
     icon: "discord",
