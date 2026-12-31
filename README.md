@@ -4,10 +4,13 @@ Official MemeWarzone link hub for `comms.memewar.zone`.
 
 ## Links
 
+- App: https://app.memewar.zone
 - Website: https://memewar.zone
+- Docs: https://docs.memewar.zone
 - X: https://x.com/memewarzone
 - Telegram: https://t.me/memewarzonehq
-- Discord: https://discord.gg/aXTkn3Asu
+- Discord: https://discord.gg/hhfgQNzt5Z
+- Reddit: https://www.reddit.com/r/MemeWarZone/
 
 ## Local development
 
@@ -32,30 +35,13 @@ dist
 
 ## Brand assets
 
-The page is styled to match the MemeBattles `dev` frontend HUD theme.
+The page follows the MemeWarzone brand kit (Command Center, Brand, Brand kit): the launchpad's dark ground and
+ember orange, Bungee for the title, Barlow for the rest. Images live in `public/assets/`:
 
-Expected local asset paths:
-
-```txt
-public/assets/navbar-logo.png
-public/assets/background.png
-```
-
-Source assets in the main frontend repo:
-
-```txt
-uptokendev/MemeBattles
-frontend/public/assets/navbar-logo.png
-frontend/public/assets/background.png
-```
-
-Current behavior:
-
-- The logo first tries `/assets/navbar-logo.png`.
-- If that is missing, it falls back to `https://memewar.zone/assets/navbar-logo.png`.
-- The background uses `/assets/background.png`; if missing, the gradient/grid HUD background still renders.
-
-For a fully self-contained deployment, copy both asset files into this repo under `public/assets/`.
+- `scene.webp`: ruined city background
+- `recruiter.webp`: recruiter soldier, signal pose
+- `wordmark.webp`: gold wordmark
+- `mark.webp`: MW mark, used as favicon
 
 ## Netlify
 
